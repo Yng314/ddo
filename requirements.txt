@@ -1,0 +1,21 @@
+# Core dependencies
+torch>=2.5.1
+torchvision>=0.20.1
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Image processing
+pillow>=9.0.0
+
+# Training utilities
+tqdm
+tensorboard
+
+# Data storage
+lmdb
+
+# Note: Install PyTorch with CUDA support:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
